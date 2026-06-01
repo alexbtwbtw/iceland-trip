@@ -9,7 +9,7 @@ Research run: 2026-06. Prices are **estimates from shoulder-season patterns**, n
 | Leg | Day | Direct possible? |
 |-----|-----|-------------------|
 | Outbound LIS → KEF | **Fri 18 Sep** | ✅ Yes — Friday is an operating day |
-| Return KEF → LIS | **Wed 23 Sep** | ❌ No — Wednesday is not an operating day; must connect |
+| Return KEF → LIS | **Sat 26 Sep** | ❌ No — Saturday is not an operating day; must connect |
 
 This forces an asymmetric routing: **direct out, connect back**.
 
@@ -23,7 +23,7 @@ This forces an asymmetric routing: **direct out, connect back**.
 ### Recommendation
 **Direct Icelandair**. One bag included on Standard. ~4h20 flight time, lands KEF mid-afternoon — daylight-arrival window holds.
 
-## Return — Wed 23 Sep 2026 (1-stop required)
+## Return — Sat 26 Sep 2026 (1-stop required)
 
 | Routing | Carriers | Total journey | Layover | Est. one-way |
 |---------|----------|---------------|---------|--------------|
@@ -46,7 +46,7 @@ This forces an asymmetric routing: **direct out, connect back**.
 | Leg | Date | Routing | Carrier | Est. £ |
 |-----|------|---------|---------|--------|
 | Outbound | Fri 18 Sep | LIS → KEF direct | Icelandair | £215–325 |
-| Return | Wed 23 Sep | KEF → CPH → LIS | Icelandair + SAS (single PNR) | £190–290 |
+| Return | Sat 26 Sep | KEF → CPH → LIS | Icelandair + SAS (single PNR) | £190–290 |
 | | | | **Total return per person** | **~£405–615 / €475–720** |
 
 ## Gotchas (Lisbon)
@@ -59,7 +59,7 @@ This forces an asymmetric routing: **direct out, connect back**.
 ## Action
 
 1. ☐ Live quote: 6× Icelandair LIS→KEF (Fri 18 Sep) on [icelandair.com](https://www.icelandair.com/)
-2. ☐ Same booking: 6× KEF→CPH→LIS (Wed 23 Sep, depart KEF ≥ 13:00) — let Icelandair offer the connection
+2. ☐ Same booking: 6× KEF→CPH→LIS (Sat 26 Sep, depart KEF ≥ 13:00) — let Icelandair offer the connection
 3. ☐ Compare with KEF→FRA→LIS as fallback
 4. ☐ Confirm baggage allowance for the codeshare leg (sometimes drops to economy-light on partner)
 

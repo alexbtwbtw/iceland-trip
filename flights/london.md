@@ -19,14 +19,14 @@ Research run: 2026-06. Prices are **estimates from shoulder-season pricing patte
 | British Airways | BA8xx | LHR T5 → KEF | 07:20–21:35 (9/wk) | +~3h10 | Full-service; Club Europe option | £160–280 |
 | Wizz Air UK | W9 | LGW → KEF | varies | — | Cabin-only base fare; bag/seat add-ons climb fast | £40–95 base |
 
-## Return — Wednesday 23 Sep 2026 (depart KEF ≥ 13:00 for AM Sky Lagoon)
+## Return — Saturday 26 Sep 2026 (depart KEF ≥ 13:00 for AM Sky Lagoon)
 
 | Airline | Flight | Route | Dep KEF | Arr LON | Notes | Est. one-way £ |
 |---------|--------|-------|---------|---------|-------|----------------|
 | **Icelandair** | **FI451** | **KEF → LHR T2** | **15:15** | **~18:25** | **Daily; sweet spot post-Sky Lagoon** | **£130–220** |
 | Icelandair | FI473 | KEF → LGW | ~17:55 | ~21:00 | Confirmed in KEF live schedule | £130–220 |
 | Icelandair | FI455 | KEF → LHR T2 | 23:35 | ~02:35 +1 | Too late — arrives middle of night | — |
-| easyJet | U2 | KEF → LGW / LTN | afternoon slots | — | ~3h05 flight time; check exact Wed | £55–130 |
+| easyJet | U2 | KEF → LGW / LTN | afternoon slots | — | ~3h05 flight time; check exact Sat | £55–130 |
 | British Airways | BA | KEF → LHR T5 | varies (some PM) | — | — | £160–280 |
 
 ## Recommendation
@@ -51,7 +51,7 @@ Why:
 
 ## Action
 
-1. ☐ Live quote 6× Icelandair FI451 LHR→KEF 18 Sep + FI451 KEF→LHR 23 Sep on [icelandair.com](https://www.icelandair.com/) — book together for the group fare
+1. ☐ Live quote 6× Icelandair FI451 LHR→KEF 18 Sep + FI451 KEF→LHR 26 Sep on [icelandair.com](https://www.icelandair.com/) — book together for the group fare
 2. ☐ Backup quote: 6× easyJet U2 LGW→KEF + KEF→LGW on [easyjet.com](https://www.easyjet.com/en/cheap-flights/london-gatwick/reykjavik-keflavik)
 3. ☐ Confirm seat allocation for the 6 — Icelandair Standard includes seat select; easyJet charges extra
 

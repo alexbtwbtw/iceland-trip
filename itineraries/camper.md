@@ -1,6 +1,6 @@
 # Variant B — Camper Van Convoy
 
-6 people · 5 nights · two campsites · two 3-berth campers in convoy
+6 people · 8 nights · four campsite bases · two 3-berth campers in convoy
 
 > Day-by-day route: see [days.md](days.md). This file is variant-specific only.
 
@@ -11,95 +11,106 @@
 | Aspect | Two 3-berths | One 6-berth motorhome |
 |--------|-------------|------------------------|
 | Availability in Iceland | Plenty | Very limited fleet |
-| Price (Sept, 5 days) | £1,200–1,650 combined | £1,800–2,500 |
+| Price (Sept, 8 days) | £2,000–2,700 combined | £3,000–4,200 |
 | Drivers needed | 2 | 1 |
-| Maneuverability | Easy on south coast | Hard at viewpoint parking |
-| Sleeping comfort | 3 + 3 (livable) | 6 packed in one box |
+| Maneuverability | Easy on south coast and peninsula | Hard at viewpoint parking |
+| Sleeping comfort | 3 + 3 (livable across 8 nights) | 6 packed in one box for 8 nights = brutal |
 | Aurora flexibility | Split — one can sleep, one can chase | All-or-nothing |
 
 If the group strongly wants to stay together: McRent and Touring Cars Iceland have a few 6-berth Hymer / Sunlight / Pilote units. Book 5+ months ahead for Sept.
 
 ## Recommended Camper Rentals
 
-All quotes are for **3-berth automatics or manuals with diesel night heater** (Webasto), pickup at KEF. Heater is **non-negotiable** in late Sept.
+All quotes are for **3-berth automatics with diesel night heater** (Webasto), pickup at KEF, **8 days**. Heater is non-negotiable in late Sept.
 
-| Company | Model class | ~£/day | Notes |
-|---------|-------------|--------|-------|
-| **Happy Campers** | "Happy 3" (VW Transporter / Renault Trafic, auto, heater) | £130–170 | Long-time market leader, all-inclusive insurance default, free KEF shuttle |
-| **Camp Easy** | "Auto 4×4" Land Cruiser camper | £180–220 | 4×4, more capable in early-snow conditions; the safer pick for Mon Jökulsárlón day in bad weather |
-| **Kúkú Campers** | "Mosa" (3-berth, auto, heater) | £110–145 | Cheapest, painted vans, slightly older fleet — fine for autumn |
-| **Indie Campers** | "Active Plus" | £125–165 | Newer fleet, good app for handover |
-| **Camper Iceland** | Various 3-berth | £130–170 | Family-run, often best on damage flexibility |
+| Company | Model | Est. total (2 vans × 8 days) | Heater | Notes |
+|---------|-------|------------------------------|--------|-------|
+| **Happy Campers** | Happy 3 (Renault Trafic auto) | **~£2,250–3,000** (with code EPIC5 = 25% off, valid Sep–Mar) | Diesel + dual battery | **24h free cancel** — best policy in set. Bedding, wifi, cookware bundled. |
+| **CampEasy** — Easy Auto EXP | VW T6.1 (3–6yr old fleet) | **~£4,700** including Zero-Risk insurance | Webasto (confirmed) | Most transparent live pricing. Free CDW + sand/ash + gravel base. Winter tyres standard. |
+| **Kúkú Campers** | Cat. BA (Renault Trafic auto) | **~£1,500–1,920** | Diesel overnight heater | Cheapest headline but **bedding NOT included** (€7/pillow per van, €23/sleeping bag) and harshest cancellation policy. |
+| **Indie Campers** | Active Plus | **~£1,500–2,500** | Confirm at booking | Bed linen, kitchen kit, unlimited mileage included |
+| **Camper Iceland** | — | **AVOID** | — | 2WD fleet stops 15 Sep 2026 — forces you into 4×4 which is overkill (F-roads closed by mid-Sept anyway) |
 
-**Insurance**: get the **all-inclusive** tier from any of them — gravel, sand & ash, water damage, super CDW. Skip and you're exposed to £2k–5k deductibles on a single south-coast windstorm.
+### Top pick — Happy Campers (Happy 3 × 2) with code EPIC5
+Best balance of trip-fit kit and policy. **Estimated all-in for 8 days: ~£2,500–£3,000.**
 
-**Pickup logistics**: 6 people landing simultaneously — most companies offer a free KEF shuttle. Two campers means two handovers in parallel; budget **90 min** at the depot, not 60.
+### Strong alternative — CampEasy (Easy Auto EXP × 2)
+Premium for transparency, Webasto confirmation, and excellent insulation. **Estimated all-in: ~£4,500–£4,800** — significantly more, justified only if you want extra confidence in autumn weather.
 
-## Campsites
+Full quote comparison and policies: [../stays/lodging_camper.md](../stays/lodging_camper.md)
 
-### Base 1 — Skógar Campsite (Fri 18, Sat 19)
+## Campsites (4 Bases)
 
-- **Location**: at the foot of Skógafoss. You can hear the waterfall from your van.
-- **Facilities**: hot showers, full kitchen building, washing machines, electric hook-ups
-- **Late-Sept status**: open through end of September most years — **verify with the campsite by email/phone in August**
-- **Price**: ~ISK 2,000–2,500 (~£12–15) per adult per night + ~ISK 1,500 (~£9) electric hook-up per van
+All open through end of September in recent years — **email each to verify for 2026 in August**.
+
+### Base 1 — Hella or Skógar Campsite (Fri 18, Sat 19)
+- Hella Camping (in town) OR Skógar Campsite (at foot of Skógafoss)
+- Skógar is darker for aurora; Hella has better facilities for laundry/groceries
+- ~£12–15/adult/night + £9/electric per van
 - **For 6 pax × 2 vans × 2 nights**: ~£170–210
-- **Booking**: walk-in usually fine outside July/August; in 2026 late Sept you'll have your pick
-- **Website**: campingskogar.is
 
-### Base 2 — Vík Camping (Sun 20, Mon 21, Tue 22)
+### Base 2 — Vík Camping (Sun 20, Mon 21)
+- 5 min walk to Vík village. Hot showers, **indoor kitchen + lounge** (huge plus in autumn rain), laundry, electric.
+- ~£12–15/adult/night + £9/electric per van
+- **For 6 pax × 2 vans × 2 nights**: ~£170–210
 
-- **Location**: 5 min walk to Vík village centre, on the hill above
-- **Facilities**: hot showers, indoor kitchen + lounge area (huge plus in late Sept rain), laundry, electric hook-ups
-- **Late-Sept status**: open year-round in recent years — verify
-- **Price**: ~ISK 2,000–2,500 (~£12–15) per adult per night + ~£9 electric per van
-- **For 6 pax × 2 vans × 3 nights**: ~£260–320
-- **Booking**: same — walk-in fine late Sept
+### Base 3 — Höfn Campsite (Tue 22, Wed 23)
+- Hafnarbúðir / Höfn Camping — in town, harbour-side
+- Hot showers, kitchen, electric, free WiFi. Walk to Pakkhús for lobster dinner.
+- ~£12–15/adult/night + £9/electric per van
+- **For 6 pax × 2 vans × 2 nights**: ~£170–210
 
-### Skaftafell Campsite — alternative for Mon night?
+### Base 4 — Snæfellsnes Campsite (Thu 24, Fri 25)
+- **Grundarfjörður** (north side, walking distance to Kirkjufell) — top pick
+- Alternatives: Arnarstapi (south side, dramatic cliff setting), Ólafsvík (west tip), Stykkishólmur (NE, ferry town)
+- Most close end of September — **Grundarfjörður usually stays open longest**, verify
+- ~£12–15/adult/night + £9/electric per van
+- **For 6 pax × 2 vans × 2 nights**: ~£170–210
 
-If you want to split the Jökulsárlón day into two halves (afternoon there, sunset back), you could **swap Mon Vík → Mon Skaftafell** (160 km closer to Jökulsárlón). Pros: sunrise at Diamond Beach Tue, less driving. Cons: breaks the "two bases" rule, costs an extra checkin/checkout, Skaftafell campsite is windier than Vík. **Default: skip — stay at Vík all 3 nights for aurora consistency.**
+Campsite details + verification action items: [../stays/lodging_camper.md](../stays/lodging_camper.md)
 
-## Cooking & Food Strategy
-
-- **Big shop on Fri** at Bónus (Reykjanesbær or Selfoss) — cheaper than Vík village stores by ~30%
-- Each camper has 2-burner stove + kettle + sink + small fridge
-- Plan: breakfasts (oats, eggs, skyr, coffee) + 2 lunches packed + dinners out 2× / cooked 3×
-- Vík dinners worth doing: **Smiðjan Brugghús** (brewery + burgers), **Suður-Vík** (cosier, lamb/fish)
-
-## Estimated Cost (6 pax, 5 nights)
+## Estimated Cost (6 pax, 8 nights)
 
 | Item | Low | High |
 |------|-----|------|
-| 2× campers (heated, all-inc insurance) × 5 days | £1,200 | £1,650 |
-| Skógar campsite × 2 nights (6 pax + 2 vans) | £170 | £210 |
-| Vík campsite × 3 nights (6 pax + 2 vans) | £260 | £320 |
-| Fuel (2× campers, ~1,400 km each, diesel) | £320 | £380 |
-| **Lodging + transport subtotal** | **£1,950** | **£2,560** |
-| **Per person** | **£325** | **£427** |
+| 2× campers (heated, all-inc insurance) × 8 days — Happy Campers + EPIC5 | £2,250 | £3,000 |
+| Skógar / Hella × 2 nights | £170 | £210 |
+| Vík × 2 nights | £170 | £210 |
+| Höfn × 2 nights | £170 | £210 |
+| Snæfellsnes × 2 nights | £170 | £210 |
+| Fuel (2× campers, ~2,200 km each, diesel) | £520 | £620 |
+| **Lodging + transport subtotal** | **£3,450** | **£4,460** |
+| **Per person** | **£575** | **£743** |
 
 Excludes flights, food, activities.
 
 ## Pros & Cons vs Variant A
 
 **Pros**
-- ~£200–500 cheaper than Airbnb variant.
-- Aurora at the door — campsite at Vík and Skógar both pitch-dark. Step out the van, no driving.
-- Total flexibility — if Monday weather is foul, swap to a different stop.
-- The "wake up to Skógafoss roaring 100m away" experience is unmatched.
+- ~£1,200–2,000 cheaper than Airbnb variant across 8 nights
+- Aurora at the door at every base — campsites at Skógar, Vík, Höfn, Snæfellsnes are all pitch dark
+- The "wake up to Skógafoss roaring 100m away" / "wake up at Stokksnes" experiences are unmatched
+- Full flexibility — bad weather Wed? Stay around Höfn doing laundry and drinking coffee instead of forcing a glacier hike
 
 **Cons**
-- Late Sept nights are 3–8°C. Heater eats diesel and you need to manage the propane/electric balance.
-- Cramped — 3 adults in a 3-berth is tight. Storage is the daily friction (where do 6 wet jackets go?).
-- Two-vehicle convoy means more fuel, two drivers, slight risk of separation. Agree on Google Maps shared location + a regrouping rule (next fuel stop).
-- Cooking, dishes, grey water dumping — 30 min/day of camp chores that you don't have at an Airbnb.
+- **8 nights in a 3-berth is tough.** 5 nights is fine; 8 starts to wear. Storage gets cluttered, drying wet gear gets harder, the cooking-cleanup cycle is daily friction.
+- Late-Sept nights are 0–4°C. Heater eats diesel + battery — manage hookups carefully.
+- The **Thursday Höfn → Snæfellsnes transit (~580 km / 7h)** is materially harder in a camper than a minivan. Heavier, slower, more fuel stops.
+- Two-vehicle convoy across 8 days = more fuel, two drivers per leg, separation risk. Agree on Google Maps shared location + regrouping rule (next fuel station).
+- Some campsites may close mid-Sept — Grundarfjörður / Arnarstapi need verification for the 24–25 Sep nights.
+
+## Hybrid Option Worth Considering
+
+For a group that likes the camper experience but wants a real bed for the Thursday transit and final stretch: **camp the first 5 nights (Hella, Vík, Höfn), then drop the campers Thu morning at a Reykjavík/Borgarnes branch and switch to an Airbnb for Snæfellsnes (Thu + Fri).**
+
+Trade-off: extra vehicle drop fee (~£100), Thursday morning admin slows you down, but you arrive at Snæfellsnes refreshed and have a proper kitchen for the peninsula nights. **Not all rental companies allow non-KEF returns** — Happy Campers does (KEF and Reykjavík); confirm.
 
 ## Action List
 
-1. ☐ Confirm flight times (Fri arrival before 16:00 ideal — late pickup eats into Day 0)
-2. ☐ Quote 2× 3-berth heated campers at Happy Campers, Camp Easy, and Indie Campers
-3. ☐ Decide: 4×4 (Camp Easy) for weather insurance, or standard (Happy/Indie) for budget
-4. ☐ Confirm Skógar + Vík campsites are open through 22 Sep 2026
-5. ☐ Pre-shop list — see [stays/lodging_camper.md](../stays/lodging_camper.md)
-6. ☐ Book × 6: Secret Lagoon, Sólheimajökull walk, Jökulsárlón zodiac, Sky Lagoon (and Katla ice cave optional)
-7. ☐ Drivers: confirm UK licence is fine (it is — no IDP needed); add second driver to both campers
+1. ☐ Confirm flight times (Fri arrival before ~14:00 ideal for vehicle pickup window)
+2. ☐ Quote 2× 3-berth heated campers at Happy Campers (code EPIC5), CampEasy, Indie Campers — confirm both vans available same dates
+3. ☐ Decide: stay-in-camper-throughout vs hybrid drop-at-Reykjavík for last 2 nights
+4. ☐ Confirm Höfn + Grundarfjörður campsites open through 25 Sep 2026
+5. ☐ Pre-shop list — see [../stays/lodging_camper.md](../stays/lodging_camper.md)
+6. ☐ Book × 6: Secret Lagoon, Sólheimajökull walk, Jökulsárlón zodiac, Sky Lagoon (+ optional Katla, Fjallsárlón)
+7. ☐ Drivers: confirm UK + Portuguese licences are fine (they are — no IDP needed); add second driver to both campers
